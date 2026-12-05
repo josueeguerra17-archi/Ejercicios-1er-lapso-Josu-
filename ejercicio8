@@ -1,0 +1,14 @@
+asistencia = int(input("Porcentaje de asistencia "))
+nota = int(input("Nota final (0-20)"))
+
+if asistencia >= 80:
+    if nota >= 19:
+        print("Estatus sobresaliente")
+    elif nota >= 14:
+        print("Aprobado")
+    elif nota >= 10:
+        print("En Recuperación")
+    else:
+        print("Reprobado")
+else:
+    print("Reprobado")

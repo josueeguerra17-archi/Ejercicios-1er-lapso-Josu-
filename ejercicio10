@@ -1,0 +1,10 @@
+nombre = input("cual es tu nombre")
+edad = int(input("cual es tu edad"))
+monto_pagar = int(input("cual es el monto"))
+
+if edad < 18 or monto_pagar >= 50:
+    descuento = monto_pagar * 0.5
+    monto_final = monto_pagar - descuento
+    print(f"felicidades {nombre} tu monto final con descuento es{monto_final}")
+else:
+    print(f"tu monto a pagar es {monto_pagar}")

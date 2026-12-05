@@ -1,0 +1,4 @@
+estudiantes = ["andrea", "sebastian", "rkcardo"]
+
+for estudiante in estudiantes:
+    print(f"hola: {estudiante}")

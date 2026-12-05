@@ -1,0 +1,4 @@
+frutas = ["pera", "mango", "banana", "fresa"]
+
+for fruta in frutas:
+    print(f"mejor futaa {fruta}")

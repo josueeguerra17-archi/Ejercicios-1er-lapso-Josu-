@@ -1,0 +1,6 @@
+año = int(input("cual es el año actual"))
+edad = int(input("cual es tu edad "))
+
+resultado = (año - edad)
+
+print(f"tu mes de nacimiento es {resultado}")

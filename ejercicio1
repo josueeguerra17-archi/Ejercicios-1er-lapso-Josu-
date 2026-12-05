@@ -1,0 +1,15 @@
+print('''hola mundo
+mi nombre es Josue
+tengo 15 años''')
+
+mensaje_uno = "hola "
+mensaje_dos = "como estas"
+print(mensaje_uno + mensaje_dos)
+
+numero_uno = 10
+numero_dos = 10
+print(numero_uno + numero_dos)
+
+nombre = input("cual es tu nombre: ")
+edad = int(input("cual es tu edad: "))
+print(f"tu nombre es: {nombre} y tienes: {edad}")
